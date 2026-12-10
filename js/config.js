@@ -16,7 +16,7 @@ window.CONFIG = (function () {
         },
 
         // Técnicos de mantenimiento (nombres oficiales según padrón)
-        tecnicos: ['FERNANDO SORIA', 'TOMÁS VERA', 'ANABELLA GUERRERO', 'FRANCISCO RAMETTA', 'CRISTIAN MERLO'],
+        tecnicos: ['FERNANDO SORIA', 'TOMÁS VERA', 'ANABELLA GUERRERO', 'FRANCISCO RAMETTA', 'CRISTIAN MERLO', 'IAN CASTRO'],
         // Código personal de 4 dígitos por técnico (esquema de las auditorías de
         // jefatura). REACTIVADO en V13.12.0 por pedido del owner: funciona como llave
         // de acceso al informe (sin código válido no se genera) y deja trazabilidad
@@ -28,7 +28,8 @@ window.CONFIG = (function () {
             '5690': 'TOMÁS VERA',
             '1959': 'ANABELLA GUERRERO',
             '1974': 'FRANCISCO RAMETTA',
-            '0731': 'CRISTIAN MERLO'
+            '0731': 'CRISTIAN MERLO',
+            '1057': 'IAN CASTRO'
         },
 
         prioridades: [
